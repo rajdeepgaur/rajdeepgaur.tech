@@ -14,6 +14,6 @@ image:
   fitMobile: cover
 links:
   - { label: Live app, href: "https://one-percent-better-pearl.vercel.app/" }
-  - { label: Private repo }
+  - { label: GitHub repo, href: "https://github.com/rajdeepgaur/one-percent-better" }
 page: false
 ---

@@ -14,6 +14,6 @@ image:
   position: top
 links:
   - { label: Live site, href: "https://alpha.rajdeepgaur.tech/" }
-  - { label: Private repo }
+  - { label: Github repo, href: "https://github.com/rajdeepgaur/alpha"}
 page: false
 ---
